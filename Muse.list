@@ -1,0 +1,10 @@
+# NAME: Muse
+# AUTHOR: sngxpro3
+# REPO: https://github.com/sngxpro3/museremoteforqx
+# Quantumult X 远程分流规则：Muse 专用
+# 用法见仓库 README
+host-suffix, muse.ai, Muse
+host-suffix, agent.meta.ai, Muse
+host-suffix, api.meta.ai, Muse
+host-suffix, meta.ai, Muse
+host-suffix, dev.meta.ai, Muse
